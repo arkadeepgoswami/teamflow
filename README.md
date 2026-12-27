@@ -6,8 +6,8 @@ A full-stack project and task management application.
 ## Technology Stack
 
 - Angular 21
-- Spring Boot 3
-- Java 17
+- Spring Boot 4
+- Java 20
 - MongoDB Atlas
 - Angular Material
 - RxJS
