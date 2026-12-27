@@ -1,0 +1,25 @@
+
+# Node
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Java / Maven
+target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
